@@ -1,5 +1,14 @@
 ## Hi there 👋
 
+I'm Martí, a Data Engineering student with a strong interest in
+machine learning, and data-driven problem solving.
+
+
+### Main tools
+- Python
+- NumPy, Pandas, scikit-learn
+- Data analysis and visualization
+
 <!--
 **martigasol/martigasol** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
